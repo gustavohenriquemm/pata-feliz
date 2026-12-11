@@ -91,25 +91,18 @@
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero" id="inicio">
-      <!-- Folhas botânicas na borda esquerda -->
-      <svg class="hero-leaf-left" viewBox="0 0 140 280" fill="none" aria-hidden="true">
-        <path d="M-10 250 C40 200, 62 120, 92 24" stroke="#62803C" stroke-width="3.5" stroke-linecap="round" />
-        <path d="M46 168 C14 148, 8 118, 22 104 C44 108, 56 138, 46 168 Z" fill="#6D8C43" />
-        <path d="M68 122 C96 106, 114 120, 108 142 C88 146, 68 136, 68 122 Z" fill="#7D9B52" />
-        <path d="M64 106 C32 92, 24 62, 42 50 C62 56, 72 84, 64 106 Z" fill="#5A7734" />
-        <path d="M84 62 C110 46, 126 56, 122 76 C104 82, 86 76, 84 62 Z" fill="#88A65E" />
-        <path d="M90 28 C78 6, 98 -2, 108 14 C106 28, 96 34, 90 28 Z" fill="#6D8C43" />
-      </svg>
+    <!-- Hero Ambiente Aconchegante com Pet de Cada Lado -->
+    <section class="hero hero-room" id="inicio">
+      <div class="hero-room-bg" aria-hidden="true"></div>
+      <div class="hero-room-overlay" aria-hidden="true"></div>
 
       <!-- Patinhas decorativas sutis -->
       <span class="paw-float paw-1" aria-hidden="true"></span>
       <span class="paw-float paw-2" aria-hidden="true"></span>
       <span class="paw-float paw-3" aria-hidden="true"></span>
 
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
+      <div class="container hero-room-stage">
+        <div class="hero-content hero-content--center reveal">
           <div class="hero-eyebrow">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <circle cx="7" cy="9" r="2"></circle><circle cx="12" cy="6.5" r="2"></circle>
@@ -126,7 +119,7 @@
 
           <p class="hero-subtitle">Mime Seus Amigos Peludos <span class="heart-outline" aria-hidden="true">&#9825;</span></p>
           <p class="hero-desc">
-            Descubra os melhores produtos para seus pets. Saudáveis, felizes e cheios de amor para cada momento em família.
+            Descubra os melhores produtos para cães e gatos. Saudáveis, felizes e cheios de amor para cada momento em família.
           </p>
 
           <div class="hero-cta-row">
@@ -178,10 +171,32 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <div class="hero-visual reveal">
-          <div class="hero-blob" aria-hidden="true"></div>
-          <img src="./assets/hero-pets.jpg" alt="Golden Retriever feliz com bandana verde e gatinho malhado cercados por petiscos e brinquedos" class="hero-pets-img" />
+      <!-- Faixa curva verde com métricas (estilo referência) -->
+      <div class="hero-stats-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 52" preserveAspectRatio="none">
+          <path d="M0,12 C380,54 1060,54 1440,12 L1440,52 L0,52 Z" fill="#2A4421" />
+        </svg>
+      </div>
+      <div class="hero-stats-bar">
+        <div class="container hero-stats-grid">
+          <div class="hero-stat">
+            <strong>+12 mil</strong>
+            <span>Clientes Felizes</span>
+          </div>
+          <div class="hero-stat">
+            <strong>+450</strong>
+            <span>Produtos Pet</span>
+          </div>
+          <div class="hero-stat">
+            <strong>24h</strong>
+            <span>Envio Rápido</span>
+          </div>
+          <div class="hero-stat">
+            <strong>4.9 ★</strong>
+            <span>Avaliação Média</span>
+          </div>
         </div>
       </div>
     </section>
